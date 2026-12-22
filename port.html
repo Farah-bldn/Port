@@ -1,372 +1,77 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <!-- Métadonnées pour le document -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Farah Belaidouni">
-  <title>Portfolio - Farah Belaidouni</title>
-  <!-- Favicon -->
-  <link href="Farah_Belaidouni.png" rel="icon" type="image/png">
-  <!-- Lien vers la feuille de style CSS -->
-  <link rel="stylesheet" href="styles.css">
-  <!-- Inclusion du script JS -->
-  <script src="script.js" defer></script>
-  <!-- Lien vers Bootstrap pour le style -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Lien vers une police Google -->
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
-  <!-- Lien vers Boxicons pour les icônes -->
-  <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
-  <!-- Lien vers EmailJS pour le formulaire de contact -->
-  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
-  <!-- Lien vers Particles.js pour l'effet de fond -->
-  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
-  <!-- Div pour l'effet de particules (animation) en arrière-plan -->
-  <div id="particles-js"></div>
-</html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio de Farah Belaidouni — Data & AI Engineer chez Dassault Systèmes, MIAGE à Dauphine PSL.">
+<title>Farah Belaidouni — Data & AI Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#070b14;--card:#101827;--card2:#0d1524;--accent:#3b82f6;--accent2:#22d3ee;--text:#e5edf7;--muted:#9fb0c3;--line:rgba(59,130,246,.25)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,rgba(59,130,246,.25),transparent),var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent2);text-decoration:none}nav{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;padding:1rem 6%;background:rgba(7,11,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+.logo{font-weight:800;color:#fff}.logo span{color:var(--accent)}nav ul{display:flex;gap:1.4rem;list-style:none}nav ul a{color:var(--text);font-size:.95rem}nav ul a:hover{color:var(--accent2)}
+section{padding:6rem 6% 4rem;max-width:1150px;margin:auto}.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{color:var(--accent2);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:600}h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin:.6rem 0}h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:1.25rem;color:var(--muted);max-width:760px}.btns{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}.btn{padding:.8rem 1.5rem;border-radius:999px;background:linear-gradient(90deg,var(--accent),#2563eb);color:#fff;font-weight:600}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+h2{font-size:2rem;margin-bottom:1.6rem}h2 span{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:1.6rem;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.visual{height:130px;border-radius:12px;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;font-size:2.6rem;color:#fff}
+.v1{background:linear-gradient(135deg,#1d4ed8,#06b6d4)}.v2{background:linear-gradient(135deg,#0f766e,#3b82f6)}.v3{background:linear-gradient(135deg,#312e81,#3b82f6)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.tag{font-size:.78rem;padding:.22rem .65rem;border-radius:999px;background:rgba(59,130,246,.15);color:#bfdbfe;border:1px solid var(--line)}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}.filters button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text);padding:.5rem 1.1rem;border-radius:999px;font-family:inherit}.filters button.active{background:var(--accent);color:#fff}
+.timeline{border-left:2px solid var(--line);padding-left:1.6rem;display:grid;gap:1.8rem}.date{color:var(--accent2);font-weight:600;font-size:.9rem}.muted{color:var(--muted)}ul.missions{margin:.5rem 0 0 1.1rem;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}footer{text-align:center;padding:2.5rem 6%;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:720px){nav ul{display:none}}
+</style>
+</head>
 <body>
-    <!-- Mode sombre -->
-    <div id="dark-mode-toggle">
-        <span class="light-mode">🌞</span>
-        <span class="dark-mode">🌙</span>
-    </div>
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <a href="#accueil">
-                <img src="Farah_Belaidouni.png" alt="Farah Belaidouni" class="logo-img">
-            </a>
-        </div>
-        <nav >
-            <ul>
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#projets">Projets</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#a-propos">À propos</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="hamburger" id="hamburger">
-            <span>&#9776;</span>
-        </div>
-        <!-- Menu latéral qui s'affiche en version mobile -->
-        <div class="sidebar-menu" id="sidebar-menu">
-            <ul>
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#projets">Projets</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#a-propos">À propos</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-        
-    </header>
+<nav><a class="logo" href="#home">Farah<span>.</span>Belaidouni</a><ul><li><a href="#about">À propos</a></li><li><a href="#skills">Compétences</a></li><li><a href="#experience">Expériences</a></li><li><a href="#projects">Projets</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 
-    <!-- Accueil -->
-    <section id="accueil" class="intro">
-        <div class="intro-text">
-            <div class="row align-items-center">
-                <!-- Colonne pour le texte -->
-                <div class="col-md-6">
-            <h1>Bienvenue sur mon Portfolio</h1>
-            <div> <p>
-                Je suis une étudiante passionnée par le développement web et l'informatique, spécialisée
-                 dans la création de sites web modernes et interactifs. Avec une solide maîtrise des technologies telles que HTML, CSS, JavaScript et Python, je cherche à utiliser mes compétences pour résoudre des problèmes réels. Mon portfolio présente quelques-uns de mes projets, chacun illustrant ma créativité et mon engagement envers l'excellence.
-            </p></div>
-            <!-- Lien pour télécharger le CV -->
-            <a href="Cv.pdf" class="button" download target="_blank">Télécharger mon CV</a>
-                </div>
-             <!-- Colonne pour l'image de présentation -->
-            <div class="col-md-6 text-center">
-                    
-                <div class="intro-image">
-                <img src="pic.PNG" alt="Photo de Farah" >
-                </div>
-            </div> 
-        </div>
-    </section>
-<!-- Section des projets -->
-<section id="projets">
-    <h2>Mes Projets</h2>
-    <div class="projects-gallery">
-        <!-- Projet Portfolio -->
-        <div class="project" onclick="openModal('portfolio')">
-            <img src="portfolio.jpg" alt="Portfolio">
-            <h3>Portfolio Personnel</h3>
-            <p>
-                Un site web interactif et responsive permettant de présenter mes compétences et mes projets.
-            </p>
-        </div>
-
-        <!-- Projet Automates -->
-        <div class="project" onclick="openModal('automates')">
-            <img src="automates.jpg" alt="Automates">
-            <h3>Études des Automates</h3>
-            <p>
-                Programmation d'algorithmes pour manipuler des automates finis en Python.
-            </p>
-        </div>
-
-        <!-- Projet Écosystème -->
-        <div class="project" onclick="openModal('ecosystem')">
-            <img src="ecosystem.jpg" alt="Écosystème">
-            <h3>Simulation Proie-Prédateur</h3>
-            <p>
-                Simulation des interactions dynamiques dans un écosystème avec le langage C.
-            </p>
-        </div>
-        <!-- Modals -->
-        <div id="modal" class="modal">
-            <div class="modal-content">
-                <!-- Bouton de fermeture -->
-                <span class="close" onclick="closeModal()">&times;</span>
-                <div id="modal-details"></div>
-            </div>
-        </div>        
-    </div>
-</section>
-<!-- Compétences -->
-<section id="competences">
-    <h2>Mes Compétences</h2>
-    
-    <!-- Bloc des Langages -->
-    <div class="skills-category">
-        <h3>Langages</h3>
-        <div class="skills-grid">
-            <div class="skill" onclick="openSkillsModal('langages', 'c')">
-                <img src="c-.png" alt="C" class="skill-icon">
-                <h4>C++</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('langages', 'java')">
-                <img src="java.png" alt="Java" class="skill-icon">
-                <h4>Java</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('langages', 'python')">
-                <img src="python.png" alt="Python" class="skill-icon">
-                <h4>Python</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('langages', 'javascript')">
-                <img src="script-java.png" alt="JavaScript" class="skill-icon">
-                <h4>JavaScript</h4>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bloc du Développement Web -->
-    <div class="skills-category">
-        <h3>Développement Web</h3>
-        <div class="skills-grid">
-            <div class="skill" onclick="openSkillsModal('dev-web', 'html')">
-                <img src="html.png" alt="HTML" class="skill-icon">
-                <h4>HTML</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('dev-web', 'css')">
-                <img src="css.png" alt="CSS" class="skill-icon">
-                <h4>CSS</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('dev-web', 'bootstrap')">
-                <img src="bootstrap.png" alt="Bootstrap" class="skill-icon">
-                <h4>Bootstrap</h4>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bloc des Outils -->
-    <div class="skills-category">
-        <h3>Outils</h3>
-        <div class="skills-grid">
-            <div class="skill" onclick="openSkillsModal('outils', 'git')">
-                <img src="gite.png" alt="Git" class="skill-icon">
-                <h4>Git</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('outils', 'linux')">
-                <img src="linux.png" alt="Linux" class="skill-icon">
-                <h4>Linux</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('outils', 'vscode')">
-                <img src="vs.png" alt="VS Code" class="skill-icon">
-                <h4>VS Code</h4>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bloc de Data Science -->
-    <div class="skills-category">
-        <h3>Data Science</h3>
-        <div class="skills-grid">
-            <div class="skill" onclick="openSkillsModal('data-science', 'pandas')">
-                <img src="panda.png" alt="Pandas" class="skill-icon">
-                <h4>Pandas</h4>
-            </div>
-            <div class="skill" onclick="openSkillsModal('data-science', 'numpy')">
-                <img src="numpy.png" alt="NumPy" class="skill-icon">
-                <h4>NumPy</h4>
-            </div>
-        </div>
-    </div>
-    <!-- Modal -->
-    <div id="modal-skills" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeSkillsModal()">&times;</span>
-            <div id="modal-skills-details"></div>
-        </div>
-    </div>
-
+<section class="hero" id="home">
+<p class="eyebrow">Paris, France · Dassault Systèmes · Dauphine PSL</p>
+<h1>Farah Belaidouni<br><span>Data &amp; AI Engineer</span></h1>
+<p class="subtitle" id="typing">Apprentie Data &amp; IA chez Dassault Systèmes (R&amp;D Customer Strategic Partnerships), étudiante en MIAGE à l'Université Paris Dauphine-PSL, diplômée en informatique de Sorbonne Université.</p>
+<div class="btns"><a class="btn" href="#projects">Voir mes projets</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn / CV</a><a class="btn ghost" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> Me contacter</a></div>
 </section>
 
+<section id="about" class="reveal"><h2>À <span>propos</span></h2>
+<p class="muted">Je construis des outils data et IA au service des opérations R&amp;D : dashboards opérationnels et stratégiques de suivi de portefeuille et d'activité, pipelines de données, et validation par IA pour fiabiliser les processus. Je collabore avec le leadership R&amp;D sur le tooling des opérations à l'international (Process &amp; Operations Transformation).</p></section>
 
-    <!-- À propos -->
-    <section id="a-propos">
-        <h2>À propos de moi</h2>
-        <p>Actuellement étudiante en informatique à la Sorbonne Université, je m'épanouis dans l'exploration des technologies numériques et leur application pratique. Grâce à des expériences diverses, du tutorat scolaire au travail en milieu professionnel, j'ai appris à aborder les défis avec rigueur et créativité. Je me spécialise dans le développement web, où j’aime transformer des idées complexes en solutions intuitives et efficaces, tout en mettant un accent particulier sur l'expérience utilisateur et l'optimisation des performances.</p>
-        <h3>Expérience professionel</h3>
-        <div class="experience">
-            <div class="experience-item boulangerie">
-                <div class="experience-overlay">
-                    <h3>Assistante de vente</h3>
-                    <p>En tant que vendeuse à l'Atelier Gourmand, j'étais responsable de l'accueil des clients, de la présentation des produits et de la gestion de la caisse. Mon rôle consistait également à conseiller les clients sur les produits de la boulangerie et à veiller à leur satisfaction en offrant un service rapide et courtois. J'ai développé des compétences en gestion de la relation client, en organisation et en gestion des stocks. Cette expérience m'a permis de renforcer mes capacités à travailler sous pression, tout en garantissant un service de qualité dans un environnement dynamique.</p>
-                </div>
-            </div>
-    
-            <div class="experience-item tutorat">
-                <div class="experience-overlay">
-                    <h3>Tutrice</h3>
-                    <p>En tant que tutrice scolaire, j'ai aidé des élèves à renforcer leurs compétences académiques dans diverses matières. Mon rôle consistait à offrir un soutien personnalisé en fonction des besoins spécifiques de chaque élève, à élaborer des plans de révision adaptés et à encourager leur motivation. Grâce à cette expérience, j'ai développé des compétences en pédagogie, en gestion du temps et en communication. J'ai également appris à rendre les matières complexes accessibles et intéressantes, tout en créant un environnement de travail positif et encourageant.</p>
-                </div>
-            </div>
-        </div>
-    
-        <div class="parcours">
-            <h3>Mon Parcours</h3>
-            <div class="parcours-container">
-                <!-- Étape : Lycée -->
-                <div class="parcours-item" onclick="openParcoursModal('lycee')">
-                    <img src="lycee.jpg" alt="Lycée" class="parcours-img">
-                    <div class="parcours-description">
-                        <h4>Lycée</h4>
-                        <p>Lycée Mohammed ESsedik Ben Yahya</p>
-                    </div>
-                </div>
-        
-                <!-- Transition visuelle -->
-                <div class="transition-arrow">→</div>
-        
-                <!-- Étape : Université -->
-                <div class="parcours-item" onclick="openParcoursModal('universite')">
-                    <img src="sorbonne.jpg" alt="Sorbonne Université" class="parcours-img">
-                    <div class="parcours-description">
-                        <h4>Université</h4>
-                        <p>Sorbonne université</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Modal Parcours -->
-        <div id="parcours-modal" class="parcours-modal">
-            <div class="modal-content">
-                <span class="close" onclick="closeParcoursModal()">&times;</span>
-                <div id="modal-parcours-details"></div>
-            </div>
-        </div>
-        
-        
-        <div class="interests">
-            <h3>Centres d'intérêt</h3>
-            <div class="interests-grid">
-                <!-- Intérêt : Dessin -->
-                <div class="interest-item">
-                    <div class="interest-overlay">
-                        <h4>Dessin</h4>
-                        <p>Passion pour le dessin et l'art graphique, une manière créative d'exprimer mes idées.</p>
-                    </div>
-                </div>
-        
-                <!-- Intérêt : Langues -->
-                <div class="interest-item">
-                    <div class="interest-overlay">
-                        <h4>Apprentissage des langues</h4>
-                        <p>Découvrir de nouvelles cultures et communiquer avec des personnes du monde entier.</p>
-                    </div>
-                </div>
-                <!-- Intérêt : Voyager -->
-                <div class="interest-item">
-                    <div class="interest-overlay">
-                        <h4>Voyager</h4>
-                        <p>Explorer de nouveaux horizons, découvrir des paysages fascinants et s'immerger dans diverses cultures.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-    </section>
-    
-    <!-- Contact -->
-    <section id="contact">
-        <h2>Contactez-moi</h2>
-        <form id="contact-form">
-            <input type="text" name="user_name" placeholder="Votre nom" required>
-            <input type="email" name="user_email" placeholder="Votre email" required>
-            <textarea name="user_message" placeholder="Votre message" required></textarea>
-            <button type="submit">Envoyer</button>
-        </form>
-        <h3>Suivez-moi!</h3>
-        <div class="social-links">
-            <!-- Lien vers GitHub -->
-            <a href="https://github.com" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.582 9.582 0 0 1 2.496-.336 9.554 9.554 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2z"></path>
-                </svg>
-            </a>
-            
-            <!-- Lien vers LinkedIn -->
-            <a href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
-                    <path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zM8.339 18.337H5.667v-8.59h2.672v8.59zM7.003 8.574a1.548 1.548 0 1 1 0-3.096 1.548 1.548 0 0 1 0 3.096zm11.335 9.763h-2.669V14.16c0-.996-.018-2.277-1.388-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248h-2.667v-8.59h2.56v1.174h.037c.355-.675 1.227-1.387 2.524-1.387 2.704 0 3.203 1.778 3.203 4.092v4.71z"></path>
-                </svg>
-            </a>
-            
-            <!-- Lien vers Facebook -->
-            <a href="https://www.facebook.com/farah.belaidouni.98" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
-                    <path d="M12.001 2.002c-5.522 0-9.999 4.477-9.999 9.999 0 4.99 3.656 9.126 8.437 9.879v-6.988h-2.54v-2.891h2.54V9.798c0-2.508 1.493-3.891 3.776-3.891 1.094 0 2.24.195 2.24.195v2.459h-1.264c-1.24 0-1.628.772-1.628 1.563v1.875h2.771l-.443 2.891h-2.328v6.988C18.344 21.129 22 16.992 22 12.001c0-5.522-4.477-9.999-9.999-9.999z"></path>
-                </svg>
-            </a>            
-            <!-- Lien vers Instagram -->
-            <a href="https://www.instagram.com/farah.belaidouni/?next=%2F" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24">
-                    <path d="M20.947 8.305a6.53 6.53 0 0 0-.419-2.216 4.61 4.61 0 0 0-2.633-2.633 6.606 6.606 0 0 0-2.186-.42c-.962-.043-1.267-.055-3.709-.055s-2.755 0-3.71.055a6.606 6.606 0 0 0-2.185.42 4.607 4.607 0 0 0-2.633 2.633 6.554 6.554 0 0 0-.419 2.185c-.043.963-.056 1.268-.056 3.71s0 2.754.056 3.71c.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.043 1.268.056 3.71.056s2.755 0 3.71-.056a6.59 6.59 0 0 0 2.186-.419 4.615 4.615 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.187.043-.962.056-1.267.056-3.71-.002-2.442-.002-2.752-.058-3.709zm-8.953 8.297c-2.554 0-4.623-2.069-4.623-4.623s2.069-4.623 4.623-4.623a4.623 4.623 0 0 1 0 9.246zm4.807-8.339a1.077 1.077 0 0 1-1.078-1.078 1.077 1.077 0 1 1 2.155 0c0 .596-.482 1.078-1.077 1.078z"></path>
-                    <circle cx="11.994" cy="11.979" r="3.003"></circle>
-                </svg>
-            </a>
-            
-        </div>
-    </section>
+<section id="skills" class="reveal"><h2>Compé<span>tences</span></h2><div class="grid">
+<div class="card"><h3>Langages &amp; données</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span></div></div>
+<div class="card"><h3>Data &amp; IA</h3><div class="tags"><span class="tag">IA / ML</span><span class="tag">NLP</span><span class="tag">Dashboards</span><span class="tag">Power BI</span><span class="tag">Pipelines de données</span><span class="tag">Analyse de données</span></div></div>
+<div class="card"><h3>Outils</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitLab</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Node.js</span></div></div>
+</div></section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <!-- Informations légales et Copyright -->
-            <div class="footer-info">
-                <p>&copy; 2024 Farah Belaidouni. Tous droits réservés.</p>
-                <p>
-                    <a href="#mentions-legales">Mentions légales</a> | 
-                    <a href="#politique-confidentialite">Politique de confidentialité</a>
-                </p>
-            </div>
-    
-            <!-- Liens de navigation -->
-            <nav class="footer-nav">
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#projets">Projets</a></li>
-                    <li><a href="#competences">Compétences</a></li>
-                    <li><a href="#a-propos">À propos</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-    
-        </div>
-    </footer>
+<section id="experience" class="reveal"><h2>Expé<span>riences</span></h2><div class="timeline">
+<div><p class="date">Sept. 2026 — aujourd'hui</p><h3>Data &amp; AI Engineer (Apprentice) — Dassault Systèmes</h3><p class="muted">R&amp;D Customer Strategic Partnerships — Process &amp; Operations Transformation</p><ul class="missions"><li>Dashboards opérationnels et stratégiques de suivi du portefeuille et de l'activité</li><li>Pipelines de données et validation IA pour la fiabilité</li><li>Collaboration avec le leadership R&amp;D sur le tooling des opérations à l'international</li></ul></div>
+<div><p class="date">Juin — août 2025</p><h3>Développeuse web (stage) — Addeus</h3><p class="muted">Développement web sur SAM, plateforme SaaS.</p></div>
+<div><p class="date">Université Paris Dauphine-PSL</p><h3>Licence MIAGE</h3><p class="muted">Méthodes Informatiques Appliquées à la Gestion des Entreprises.</p></div>
+<div><p class="date">Sorbonne Université</p><h3>Licence Informatique</h3><p class="muted">Fondamentaux de l'informatique : algorithmique, programmation, bases de données.</p></div>
+</div></section>
+
+<section id="projects" class="reveal"><h2>Pro<span>jets</span></h2>
+<div class="filters"><button class="active" data-filter="all">Tous</button><button data-filter="data">Data &amp; IA</button><button data-filter="web">Web</button></div>
+<div class="grid">
+<article class="card project" data-cat="data web"><div class="visual v1"><i class="fas fa-film"></i></div><h3>Ciné-Cloud</h3><p class="muted">Plateforme catalogue de films bilingue FR/EN : API TMDB en temps réel, cache Redis (cache-aside), authentification et favoris PostgreSQL, logs d'activité Kafka, dark mode, pagination. Déployée avec Docker, Kubernetes (Minikube) et GitLab CI (Kaniko).</p><div class="tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span></div><a href="https://github.com/Farah-bldn/cinecloud" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
+<article class="card project" data-cat="web"><div class="visual v2"><i class="fas fa-utensils"></i></div><h3>CookAlgo</h3><p class="muted">Application web full-stack de recettes avec filtrage intelligent, recherche avancée, profils publics/privés, likes, commentaires et interface admin.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span></div><a href="https://github.com/Farah-bldn/CookAlgo" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
+<article class="card project" data-cat="web"><div class="visual v3"><i class="fas fa-user-astronaut"></i></div><h3>Portfolio Personnel</h3><p class="muted">Ce portfolio : page unique HTML/CSS/JavaScript, thème sombre bleu, animations au scroll et filtres de projets interactifs.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="https://github.com/Farah-bldn/Port" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
+</div></section>
+
+<section id="contact" class="reveal"><h2>Con<span>tact</span></h2>
+<p class="muted">Une question, une opportunité, un projet data/IA ? Écrivez-moi.</p>
+<div class="btns"><a class="btn" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> belaidounifarah@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a><a class="btn ghost" href="https://github.com/Farah-bldn" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div></section>
+
+<footer>© Farah Belaidouni — Data &amp; AI Engineer, Dassault Systèmes · MIAGE, Dauphine PSL</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{
+document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+const f=btn.dataset.filter;document.querySelectorAll('.project').forEach(p=>{p.style.display=(f==='all'||p.dataset.cat.includes(f))?'':'none'});}));
+</script>
 </body>
 </html>
