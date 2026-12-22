@@ -62,7 +62,7 @@ export const i18n = {
       certs: 'Certifications',
       tap: 'clique pour voir les missions',
       edu: [
-        { role: 'Master MIAGE', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept. 2026 - 2028', logo: 'D', items: ['Informatique décisionnelle, systèmes d’information, gestion de projet, en alternance'] },
+        { role: 'Master MIAGE', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept. 2026 - 2028', logo: 'D', logoImg: `${BASE}logos/dauphine.png`, items: ['Informatique décisionnelle, systèmes d’information, gestion de projet, en alternance'] },
         { role: 'Licence Informatique (DANT)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept. 2023 - présent', logo: 'S', logoImg: `${BASE}logos/sorbonne.svg`, items: ['Algorithmique, Java, Python, C, Data Science, Web', 'Membre de l’ALIAS, association ludique et informatique'] },
         { role: 'Baccalauréat Sciences Expérimentales', org: 'Mention Très Bien', place: '', date: '2020 - 2023', logo: 'B', items: [] },
       ],
@@ -86,6 +86,7 @@ export const i18n = {
           place: 'Paris',
           date: 'Juin - août 2025',
           logo: 'A',
+          logoImg: `${BASE}logos/addeus.png`,
           items: [
             'Assistant « SAM » : datasets JSONL et fine-tuning de LLM avec Vertex AI (Google Cloud)',
             'Optimisation BDD (TypeORM / PostgreSQL) et pipelines (Make, Phantom Buster) supprimant 100 % des tâches manuelles',
@@ -98,6 +99,8 @@ export const i18n = {
           place: 'Paris',
           date: 'Jan. 2024 - aujourd’hui',
           logo: 'P',
+          logoImg: `${BASE}logos/parkours.png`,
+          logoBg: '#1f2a44',
           items: ['Accompagnement pédagogique, suivi de progression et communication avec les parents'],
         },
       ],
@@ -198,7 +201,7 @@ export const i18n = {
       certs: 'Certifications',
       tap: 'click to see the missions',
       edu: [
-        { role: 'MIAGE Master', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept 2026 - 2028', logo: 'D', items: ['Decision-support computing, information systems, project management, work-study'] },
+        { role: 'MIAGE Master', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept 2026 - 2028', logo: 'D', logoImg: `${BASE}logos/dauphine.png`, items: ['Decision-support computing, information systems, project management, work-study'] },
         { role: 'BSc Computer Science (DANT track)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept 2023 - present', logo: 'S', logoImg: `${BASE}logos/sorbonne.svg`, items: ['Algorithms, Java, Python, C, Data Science, Web', 'Member of ALIAS, the computer science and games society'] },
         { role: 'Baccalauréat, Experimental Sciences', org: 'Highest honours (Très Bien)', place: '', date: '2020 - 2023', logo: 'B', items: [] },
       ],
@@ -222,6 +225,7 @@ export const i18n = {
           place: 'Paris',
           date: 'Jun - Aug 2025',
           logo: 'A',
+          logoImg: `${BASE}logos/addeus.png`,
           items: [
             '"SAM" assistant: JSONL datasets and LLM fine-tuning with Vertex AI (Google Cloud)',
             'Database optimisation (TypeORM / PostgreSQL) and pipelines (Make, Phantom Buster) removing 100% of manual tasks',
@@ -234,6 +238,8 @@ export const i18n = {
           place: 'Paris',
           date: 'Jan 2024 - present',
           logo: 'P',
+          logoImg: `${BASE}logos/parkours.png`,
+          logoBg: '#1f2a44',
           items: ['Teaching support, progress tracking and direct communication with parents'],
         },
       ],

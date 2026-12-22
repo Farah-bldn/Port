@@ -37,3 +37,8 @@ In the repository settings, set **Pages > Source** to **GitHub Actions**.
 
 - LinkedIn: https://www.linkedin.com/in/farah-belaidouni-5a22002bb/
 - GitHub: https://github.com/Farah-bldn
+
+## Crédits des logos
+
+Les logos appartiennent à leurs propriétaires respectifs (Dassault Systèmes, Sorbonne Université, Université Paris Dauphine - PSL, Addeus, Parkours) et sont utilisés uniquement pour identifier la formation et les expériences. Logo Dauphine-PSL (2019) : Dauphine-PSL, via Wikimedia Commons, licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0).
+
