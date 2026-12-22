@@ -10,40 +10,48 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--bg:#070b14;--card:#101827;--card2:#0d1524;--accent:#3b82f6;--accent2:#22d3ee;--text:#e5edf7;--muted:#9fb0c3;--line:rgba(59,130,246,.25)}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,rgba(59,130,246,.25),transparent),var(--bg);color:var(--text);line-height:1.6}
-a{color:var(--accent2);text-decoration:none}nav{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;padding:1rem 6%;background:rgba(7,11,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
-.logo{font-weight:800;color:#fff}.logo span{color:var(--accent)}nav ul{display:flex;gap:1.4rem;list-style:none}nav ul a{color:var(--text);font-size:.95rem}nav ul a:hover{color:var(--accent2)}
-section{padding:6rem 6% 4rem;max-width:1150px;margin:auto}.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1000px 500px at 85% -10%,rgba(59,130,246,.28),transparent),radial-gradient(700px 400px at -10% 30%,rgba(34,211,238,.12),transparent),var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:30;transition:width .1s}
+a{color:var(--accent2);text-decoration:none}nav{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;padding:1rem 6%;background:rgba(7,11,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:20}
+.logo{font-weight:800;color:#fff}.logo span{color:var(--accent)}nav ul{display:flex;gap:1.4rem;list-style:none}nav ul a{color:var(--text);font-size:.95rem;position:relative}nav ul a:after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent2);transition:width .3s}nav ul a:hover:after{width:100%}
+#burger{display:none;background:none;border:none;color:#fff;font-size:1.3rem;cursor:pointer}
+section{padding:6rem 6% 4rem;max-width:1150px;margin:auto}.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;animation:fadeUp .9s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 .eyebrow{color:var(--accent2);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:600}h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin:.6rem 0}h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{font-size:1.25rem;color:var(--muted);max-width:760px}.btns{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}.btn{padding:.8rem 1.5rem;border-radius:999px;background:linear-gradient(90deg,var(--accent),#2563eb);color:#fff;font-weight:600}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.subtitle{font-size:1.2rem;color:var(--muted);max-width:780px}.btns{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}.btn{padding:.8rem 1.5rem;border-radius:999px;background:linear-gradient(90deg,var(--accent),#2563eb);color:#fff;font-weight:600;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(59,130,246,.35)}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;margin-top:3rem;max-width:760px}.stat{background:rgba(16,24,39,.75);border:1px solid var(--line);border-radius:16px;padding:1.2rem;text-align:center}.stat b{font-size:2rem;color:#fff;display:block}.stat span{color:var(--muted);font-size:.88rem}
 h2{font-size:2rem;margin-bottom:1.6rem}h2 span{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
-.card{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:1.6rem;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.card{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:1.6rem;transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 16px 34px rgba(0,0,0,.35)}
 .visual{height:130px;border-radius:12px;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;font-size:2.6rem;color:#fff}
 .v1{background:linear-gradient(135deg,#1d4ed8,#06b6d4)}.v2{background:linear-gradient(135deg,#0f766e,#3b82f6)}.v3{background:linear-gradient(135deg,#312e81,#3b82f6)}
-.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.tag{font-size:.78rem;padding:.22rem .65rem;border-radius:999px;background:rgba(59,130,246,.15);color:#bfdbfe;border:1px solid var(--line)}
-.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}.filters button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text);padding:.5rem 1.1rem;border-radius:999px;font-family:inherit}.filters button.active{background:var(--accent);color:#fff}
-.timeline{border-left:2px solid var(--line);padding-left:1.6rem;display:grid;gap:1.8rem}.date{color:var(--accent2);font-weight:600;font-size:.9rem}.muted{color:var(--muted)}ul.missions{margin:.5rem 0 0 1.1rem;color:var(--muted)}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}footer{text-align:center;padding:2.5rem 6%;color:var(--muted);border-top:1px solid var(--line)}
-@media(max-width:720px){nav ul{display:none}}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.tag{font-size:.8rem;padding:.28rem .7rem;border-radius:999px;background:rgba(59,130,246,.14);color:#bfdbfe;border:1px solid var(--line);cursor:default;transition:all .2s}.tag:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}.filters button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text);padding:.5rem 1.1rem;border-radius:999px;font-family:inherit;transition:all .2s}.filters button.active,.filters button:hover{background:var(--accent);color:#fff}
+.timeline{border-left:2px solid var(--line);padding-left:1.8rem;display:grid;gap:2rem}.timeline>div{position:relative}.timeline>div:before{content:'';position:absolute;left:calc(-1.8rem - 7px);top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 5px rgba(34,211,238,.15)}
+.date{color:var(--accent2);font-weight:600;font-size:.9rem}.muted{color:var(--muted)}ul.missions{margin:.5rem 0 0 1.1rem;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}footer{text-align:center;padding:2.5rem 6%;color:var(--muted);border-top:1px solid var(--line)}
+#top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--accent);color:#fff;cursor:pointer;display:none;z-index:20}
+@media(max-width:760px){#burger{display:block}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,11,20,.97);padding:1.2rem 6%}nav ul.open{display:flex}}
 </style>
 </head>
 <body>
-<nav><a class="logo" href="#home">Farah<span>.</span>Belaidouni</a><ul><li><a href="#about">À propos</a></li><li><a href="#skills">Compétences</a></li><li><a href="#experience">Expériences</a></li><li><a href="#projects">Projets</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div id="progress"></div>
+<nav><a class="logo" href="#home">Farah<span>.</span>Belaidouni</a><button id="burger" aria-label="Menu"><i class="fas fa-bars"></i></button><ul id="menu"><li><a href="#about">À propos</a></li><li><a href="#skills">Compétences</a></li><li><a href="#experience">Expériences</a></li><li><a href="#projects">Projets</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 
 <section class="hero" id="home">
 <p class="eyebrow">Paris, France · Dassault Systèmes · Dauphine PSL</p>
 <h1>Farah Belaidouni<br><span>Data &amp; AI Engineer</span></h1>
-<p class="subtitle" id="typing">Apprentie Data &amp; IA chez Dassault Systèmes (R&amp;D Customer Strategic Partnerships), étudiante en MIAGE à l'Université Paris Dauphine-PSL, diplômée en informatique de Sorbonne Université.</p>
-<div class="btns"><a class="btn" href="#projects">Voir mes projets</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn / CV</a><a class="btn ghost" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> Me contacter</a></div>
+<p class="subtitle">Apprentie Data &amp; IA chez Dassault Systèmes (R&amp;D Customer Strategic Partnerships), étudiante en MIAGE à l'Université Paris Dauphine-PSL, diplômée en informatique de Sorbonne Université.</p>
+<div class="btns"><a class="btn" href="#projects">Voir mes projets</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn / CV</a><a class="btn ghost" href="https://github.com/Farah-bldn" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a><a class="btn ghost" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> Email</a></div>
+<div class="stats"><div class="stat"><b class="count" data-target="3">0</b><span>projets mis en avant</span></div><div class="stat"><b class="count" data-target="2">0</b><span>expériences professionnelles</span></div><div class="stat"><b class="count" data-target="2">0</b><span>universités parisiennes</span></div><div class="stat"><b class="count" data-target="9">0</b><span>repos GitHub</span></div></div>
 </section>
 
 <section id="about" class="reveal"><h2>À <span>propos</span></h2>
 <p class="muted">Je construis des outils data et IA au service des opérations R&amp;D : dashboards opérationnels et stratégiques de suivi de portefeuille et d'activité, pipelines de données, et validation par IA pour fiabiliser les processus. Je collabore avec le leadership R&amp;D sur le tooling des opérations à l'international (Process &amp; Operations Transformation).</p></section>
 
 <section id="skills" class="reveal"><h2>Compé<span>tences</span></h2><div class="grid">
-<div class="card"><h3>Langages &amp; données</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span></div></div>
-<div class="card"><h3>Data &amp; IA</h3><div class="tags"><span class="tag">IA / ML</span><span class="tag">NLP</span><span class="tag">Dashboards</span><span class="tag">Power BI</span><span class="tag">Pipelines de données</span><span class="tag">Analyse de données</span></div></div>
-<div class="card"><h3>Outils</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitLab</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Node.js</span></div></div>
+<div class="card"><h3><i class="fas fa-code"></i> Langages &amp; données</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span></div></div>
+<div class="card"><h3><i class="fas fa-brain"></i> Data &amp; IA</h3><div class="tags"><span class="tag">IA / ML</span><span class="tag">NLP</span><span class="tag">Dashboards</span><span class="tag">Power BI</span><span class="tag">Pipelines de données</span><span class="tag">Analyse de données</span></div></div>
+<div class="card"><h3><i class="fas fa-tools"></i> Outils</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitLab</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Node.js</span></div></div>
 </div></section>
 
 <section id="experience" class="reveal"><h2>Expé<span>riences</span></h2><div class="timeline">
@@ -56,22 +64,27 @@ h2{font-size:2rem;margin-bottom:1.6rem}h2 span{color:var(--accent)}.grid{display
 <section id="projects" class="reveal"><h2>Pro<span>jets</span></h2>
 <div class="filters"><button class="active" data-filter="all">Tous</button><button data-filter="data">Data &amp; IA</button><button data-filter="web">Web</button></div>
 <div class="grid">
-<article class="card project" data-cat="data web"><div class="visual v1"><i class="fas fa-film"></i></div><h3>Ciné-Cloud</h3><p class="muted">Plateforme catalogue de films bilingue FR/EN : API TMDB en temps réel, cache Redis (cache-aside), authentification et favoris PostgreSQL, logs d'activité Kafka, dark mode, pagination. Déployée avec Docker, Kubernetes (Minikube) et GitLab CI (Kaniko).</p><div class="tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span></div><a href="https://github.com/Farah-bldn/cinecloud" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
+<article class="card project" data-cat="data web"><div class="visual v1"><i class="fas fa-film"></i></div><h3>Ciné-Cloud</h3><p class="muted">Plateforme catalogue de films bilingue FR/EN : API TMDB en temps réel, cache Redis (cache-aside), authentification et favoris PostgreSQL, logs d'activité Kafka, dark mode, pagination. Docker, Kubernetes (Minikube), GitLab CI (Kaniko).</p><div class="tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span></div><a href="https://github.com/Farah-bldn/cinecloud" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
 <article class="card project" data-cat="web"><div class="visual v2"><i class="fas fa-utensils"></i></div><h3>CookAlgo</h3><p class="muted">Application web full-stack de recettes avec filtrage intelligent, recherche avancée, profils publics/privés, likes, commentaires et interface admin.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span></div><a href="https://github.com/Farah-bldn/CookAlgo" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
-<article class="card project" data-cat="web"><div class="visual v3"><i class="fas fa-user-astronaut"></i></div><h3>Portfolio Personnel</h3><p class="muted">Ce portfolio : page unique HTML/CSS/JavaScript, thème sombre bleu, animations au scroll et filtres de projets interactifs.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="https://github.com/Farah-bldn/Port" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
+<article class="card project" data-cat="web"><div class="visual v3"><i class="fas fa-user-astronaut"></i></div><h3>Portfolio Personnel</h3><p class="muted">Ce portfolio : page unique HTML/CSS/JavaScript, thème sombre bleu, animations, compteurs et filtres de projets interactifs, hébergé sur GitHub Pages.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a href="https://github.com/Farah-bldn/Port" target="_blank" rel="noopener">Voir le code <i class="fas fa-arrow-right"></i></a></article>
 </div></section>
 
 <section id="contact" class="reveal"><h2>Con<span>tact</span></h2>
 <p class="muted">Une question, une opportunité, un projet data/IA ? Écrivez-moi.</p>
-<div class="btns"><a class="btn" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> belaidounifarah@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a><a class="btn ghost" href="https://github.com/Farah-bldn" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div></section>
+<div class="btns"><a class="btn" href="mailto:belaidounifarah@gmail.com"><i class="fas fa-envelope"></i> belaidounifarah@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/farah-belaidouni-5a22002bb/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn / CV</a><a class="btn ghost" href="https://github.com/Farah-bldn" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div></section>
 
 <footer>© Farah Belaidouni — Data &amp; AI Engineer, Dassault Systèmes · MIAGE, Dauphine PSL</footer>
+<button id="top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{
-document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
-const f=btn.dataset.filter;document.querySelectorAll('.project').forEach(p=>{p.style.display=(f==='all'||p.dataset.cat.includes(f))?'':'none'});}));
+document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.project').forEach(p=>{p.style.display=(f==='all'||p.dataset.cat.includes(f))?'':'none'});}));
+document.querySelectorAll('.count').forEach(el=>{const target=+el.dataset.target;let n=0;const step=()=>{n++;el.textContent=n;if(n<target)setTimeout(step,140)};setTimeout(step,300)});
+document.getElementById('burger').addEventListener('click',()=>document.getElementById('menu').classList.toggle('open'));
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+const topBtn=document.getElementById('top');
+window.addEventListener('scroll',()=>{const h=document.documentElement;const pct=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('progress').style.width=pct+'%';topBtn.style.display=h.scrollTop>500?'block':'none'});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 </script>
 </body>
 </html>
