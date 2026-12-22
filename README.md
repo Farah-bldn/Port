@@ -1,25 +1,37 @@
-# Portfolio — Farah Belaidouni
+# Portfolio - Farah Belaidouni
 
-Personal portfolio of **Farah Belaidouni**, Data & AI Engineer (Apprentice) @ Dassault Systèmes, MIAGE @ Université Paris Dauphine-PSL.
+Interactive portfolio of **Farah Belaidouni**, Data & AI Engineer (apprentice) at Dassault Systèmes, MIAGE Master at Université Paris Dauphine-PSL.
 
-🌐 **Live site:** https://farah-bldn.github.io/Port/
+Live site: https://farah-bldn.github.io/Port/
 
 ## Stack
 
-Single-file site — HTML, CSS and JavaScript (`index.html`), dark blue theme, hosted on GitHub Pages.
+React 19, Vite, Framer Motion, Three.js (`@react-three/fiber`). Hosted on GitHub Pages.
 
-## Sections
+## Features
 
-- **À propos** — Dassault Systèmes R&D Customer Strategic Partnerships missions: operational & strategic dashboards, data pipelines, AI validation
-- **Compétences** — Python, SQL, Java, JavaScript, Power BI, Git/GitLab, MongoDB, MySQL, AI/ML/NLP, dashboards, data pipelines
-- **Expériences** — Dassault Systèmes, Addeus, Dauphine MIAGE, Sorbonne Université
-- **Projets** — interactive cards with filters
-- **Contact** — email, LinkedIn, GitHub
+- Full-screen hero with a glass card, round photo that follows the cursor, letter-scramble typewriter, bouncing scroll chevron
+- Scrapbook "About" notebook: spiral binding, polaroid with washi tape, handwritten bio, floating stickers
+- Education and experience cards that expand to show the missions
+- Project grid (wide featured cards) with hover zoom and a detail modal
+- 3D skills sphere with technology logos: drag to rotate, auto-rotates again after 2 s, click a logo to filter projects
+- Contact footer with an animated gradient ring around the photo
+- Self-drawing vine dividers, FR / EN switch, light and dark theme, scroll progress bar
 
-## Featured projects
+All content lives in `src/data.js` (French and English).
 
-- [Ciné-Cloud](https://github.com/Farah-bldn/cinecloud) — film catalogue platform (React, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes)
-- [CookAlgo](https://github.com/Farah-bldn/CookAlgo) — full-stack recipe app (React, Node.js, MongoDB)
+## Develop
+
+```bash
+npm install
+npm run dev      # http://localhost:5173/Port/
+npm run build    # outputs dist/
+```
+
+## Deploy
+
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes `dist/` to GitHub Pages.
+In the repository settings, set **Pages > Source** to **GitHub Actions**.
 
 ## Links
 
