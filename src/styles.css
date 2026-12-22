@@ -119,14 +119,16 @@ main, .footer { position: relative; z-index: 1; }
 .row:first-of-type { border-top: none; }
 .row__head { width: 100%; display: flex; align-items: center; gap: 0.9rem; text-align: left; background: none; border: none; padding: 0.9rem 0; cursor: pointer; }
 .row__head:disabled { cursor: default; }
-.logo { flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--white); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-weight: 700; color: var(--rose2); font-size: 1.1rem; }
+.logo.logo--img { background: #fff; padding: 6px 8px; }
+.logo.logo--img img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.logo { flex: none; width: 84px; height: 52px; border-radius: 14px; background: var(--white); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-weight: 700; color: var(--rose2); font-size: 1.1rem; }
 .row__txt { flex: 1; display: flex; flex-direction: column; line-height: 1.35; }
 .row__txt b { font-weight: 600; color: var(--plum); font-size: 0.98rem; }
 .row__txt em { font-style: normal; color: var(--rose2); font-weight: 500; font-size: 0.9rem; }
 .row__txt small { color: var(--muted); font-size: 0.82rem; display: flex; align-items: center; gap: 0.25rem; flex-wrap: wrap; }
 .row__chev { color: var(--rose); transition: transform 0.3s; flex: none; }
 .row--open .row__chev { transform: rotate(180deg); }
-.row ul { overflow: hidden; list-style: none; padding: 0 0 0.9rem 66px; color: var(--muted); font-size: 0.9rem; }
+.row ul { overflow: hidden; list-style: none; padding: 0 0 0.9rem 98px; color: var(--muted); font-size: 0.9rem; }
 .row li { position: relative; padding-left: 1rem; margin-bottom: 0.35rem; }
 .row li::before { content: '✿'; position: absolute; left: 0; color: var(--rose); font-size: 0.75rem; top: 0.1rem; }
 .tap { font-family: 'Caveat', cursive; color: var(--rose2); font-size: 1.1rem; margin-top: 0.4rem; opacity: 0.8; }

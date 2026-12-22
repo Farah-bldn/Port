@@ -26,7 +26,9 @@ function Row({ r, openIdx, i, setOpen }) {
   return (
     <div className={`row ${open ? 'row--open' : ''}`}>
       <button className="row__head" onClick={() => has && setOpen(open ? -1 : i)} disabled={!has}>
-        <span className="logo">{r.logo}</span>
+        <span className={`logo ${r.logoImg ? 'logo--img' : ''}`}>
+          {r.logoImg ? <img src={r.logoImg} alt={r.org} loading="lazy" /> : r.logo}
+        </span>
         <span className="row__txt">
           <b>{r.role}</b>
           <em>{r.org}</em>

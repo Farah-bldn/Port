@@ -63,7 +63,7 @@ export const i18n = {
       tap: 'clique pour voir les missions',
       edu: [
         { role: 'Master MIAGE', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept. 2026 - 2028', logo: 'D', items: ['Informatique décisionnelle, systèmes d’information, gestion de projet, en alternance'] },
-        { role: 'Licence Informatique (DANT)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept. 2023 - présent', logo: 'S', items: ['Algorithmique, Java, Python, C, Data Science, Web', 'Membre de l’ALIAS, association ludique et informatique'] },
+        { role: 'Licence Informatique (DANT)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept. 2023 - présent', logo: 'S', logoImg: `${BASE}logos/sorbonne.svg`, items: ['Algorithmique, Java, Python, C, Data Science, Web', 'Membre de l’ALIAS, association ludique et informatique'] },
         { role: 'Baccalauréat Sciences Expérimentales', org: 'Mention Très Bien', place: '', date: '2020 - 2023', logo: 'B', items: [] },
       ],
       exp: [
@@ -73,6 +73,7 @@ export const i18n = {
           place: 'Vélizy-Villacoublay',
           date: 'Sept. 2026 - aujourd’hui',
           logo: 'DS',
+          logoImg: `${BASE}logos/dassault.png`,
           items: [
             'Dashboards opérationnels et stratégiques pour le suivi du portefeuille et de l’activité',
             'Pipelines de données et composants de validation par IA pour la fiabilité et la cohérence des données',
@@ -198,7 +199,7 @@ export const i18n = {
       tap: 'click to see the missions',
       edu: [
         { role: 'MIAGE Master', org: 'Université Paris Dauphine-PSL', place: 'Paris', date: 'Sept 2026 - 2028', logo: 'D', items: ['Decision-support computing, information systems, project management, work-study'] },
-        { role: 'BSc Computer Science (DANT track)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept 2023 - present', logo: 'S', items: ['Algorithms, Java, Python, C, Data Science, Web', 'Member of ALIAS, the computer science and games society'] },
+        { role: 'BSc Computer Science (DANT track)', org: 'Sorbonne Université, Jussieu', place: 'Paris', date: 'Sept 2023 - present', logo: 'S', logoImg: `${BASE}logos/sorbonne.svg`, items: ['Algorithms, Java, Python, C, Data Science, Web', 'Member of ALIAS, the computer science and games society'] },
         { role: 'Baccalauréat, Experimental Sciences', org: 'Highest honours (Très Bien)', place: '', date: '2020 - 2023', logo: 'B', items: [] },
       ],
       exp: [
@@ -208,6 +209,7 @@ export const i18n = {
           place: 'Vélizy-Villacoublay',
           date: 'Sept 2026 - present',
           logo: 'DS',
+          logoImg: `${BASE}logos/dassault.png`,
           items: [
             'Operational and strategic dashboards for portfolio monitoring and activity tracking',
             'Data pipelines and AI-driven validation components for data reliability and consistency',
