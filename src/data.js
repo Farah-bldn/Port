@@ -104,7 +104,11 @@ export const i18n = {
           items: ['Accompagnement pédagogique, suivi de progression et communication avec les parents'],
         },
       ],
-      certList: ['MySQL for Data Engineering', 'Statistics for Data Science', 'Generative AI: Prompt Engineering'],
+      certList: [
+        { name: 'MySQL for Data Engineering', url: '' },
+        { name: 'Statistics for Data Science', url: '' },
+        { name: 'Generative AI: Prompt Engineering', url: '' },
+      ],
     },
     projects: {
       title: 'Projets',
@@ -239,7 +243,11 @@ export const i18n = {
           items: ['Teaching support, progress tracking and direct communication with parents'],
         },
       ],
-      certList: ['MySQL for Data Engineering', 'Statistics for Data Science', 'Generative AI: Prompt Engineering'],
+      certList: [
+        { name: 'MySQL for Data Engineering', url: '' },
+        { name: 'Statistics for Data Science', url: '' },
+        { name: 'Generative AI: Prompt Engineering', url: '' },
+      ],
     },
     projects: {
       title: 'Projects',

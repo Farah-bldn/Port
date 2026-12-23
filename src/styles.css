@@ -247,3 +247,5 @@ main, .footer { position: relative; z-index: 1; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition-duration: 0.01ms !important; }
 }
+.chip--link { display: inline-flex; align-items: center; gap: 0.3rem; text-decoration: none; transition: background 0.2s; }
+.chip--link:hover { background: var(--line); }

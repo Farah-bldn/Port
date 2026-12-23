@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GraduationCap, Briefcase, MapPin, ChevronDown } from 'lucide-react';
+import { GraduationCap, Briefcase, MapPin, ChevronDown, ExternalLink } from 'lucide-react';
 import { photo } from '../data.js';
 import Signature from './Signature.jsx';
 
@@ -107,7 +107,9 @@ export default function About({ t }) {
       <Reveal delay={0.1}>
         <div className="certs">
           <b>{a.certs}</b>
-          {a.certList.map((c) => (<span key={c} className="chip">{c}</span>))}
+          {a.certList.map((c) => c.url
+            ? (<a key={c.name} className="chip chip--link" href={c.url} target="_blank" rel="noreferrer">{c.name} <ExternalLink size={12} /></a>)
+            : (<span key={c.name} className="chip">{c.name}</span>))}
         </div>
       </Reveal>
     </section>
