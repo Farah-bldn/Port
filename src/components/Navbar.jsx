@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Globe, Moon, Sun, Flower2, Sigma } from 'lucide-react';
+import { Menu, X, Globe, Moon, Sun } from 'lucide-react';
 import { photo } from '../data.js';
 
 const ids = ['hero', 'about', 'projects', 'skills', 'contact'];
 
-export default function Navbar({ t, lang, setLang, dark, setDark, rigor, setRigor, visible }) {
+export default function Navbar({ t, lang, setLang, dark, setDark, visible }) {
   const [active, setActive] = useState('hero');
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -46,9 +46,6 @@ export default function Navbar({ t, lang, setLang, dark, setDark, rigor, setRigo
                 {active === id && <motion.i layoutId="nav-underline" className="nav__line" />}
               </button>
             ))}
-            <button className="chip-btn" onClick={() => setRigor(!rigor)} title={t.nav.modeTip} aria-pressed={rigor}>
-              {rigor ? <Flower2 size={13} /> : <Sigma size={13} />} {rigor ? t.nav.modeSoft : t.nav.modeRigor}
-            </button>
             <button className="chip-btn" onClick={() => setLang(lang === 'fr' ? 'en' : 'fr')}>
               <Globe size={12} /> {lang === 'fr' ? 'EN' : 'FR'}
             </button>
@@ -71,9 +68,6 @@ export default function Navbar({ t, lang, setLang, dark, setDark, rigor, setRigo
                 {t.nav[id === 'hero' ? 'home' : id]}
               </button>
             ))}
-            <button className="chip-btn" onClick={() => setRigor(!rigor)}>
-              {rigor ? <Flower2 size={16} /> : <Sigma size={16} />} {rigor ? t.nav.modeSoft : t.nav.modeRigor}
-            </button>
             <button className="chip-btn" onClick={() => setLang(lang === 'fr' ? 'en' : 'fr')}>
               <Globe size={16} /> {lang === 'fr' ? 'English' : 'Français'}
             </button>

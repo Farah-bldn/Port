@@ -42,7 +42,7 @@ export const skillAliases = { SQL: ['PostgreSQL'], GitLab: ['GitLab CI'], 'Googl
 
 export const i18n = {
   fr: {
-    nav: { home: 'Accueil', about: 'À propos', projects: 'Projets', skills: 'Compétences', contact: 'Contact', modeSoft: 'douce', modeRigor: 'rigoureuse', modeTip: 'Douce dans la forme, rigoureuse dans le fond' },
+    nav: { home: 'Accueil', about: 'À propos', projects: 'Projets', skills: 'Compétences', contact: 'Contact' },
     hero: {
       name: 'Bonjour, je suis Farah',
       role: 'Ingénieure Data & IA · Dassault Systèmes',
@@ -181,7 +181,7 @@ export const i18n = {
     },
   },
   en: {
-    nav: { home: 'Home', about: 'About', projects: 'Projects', skills: 'Skills', contact: 'Contact', modeSoft: 'soft', modeRigor: 'rigorous', modeTip: 'Soft in form, rigorous in substance' },
+    nav: { home: 'Home', about: 'About', projects: 'Projects', skills: 'Skills', contact: 'Contact' },
     hero: {
       name: "Hi, I'm Farah",
       role: 'Data & AI Engineer · Dassault Systèmes',
