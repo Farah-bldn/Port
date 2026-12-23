@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8a6d7a"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" rx="18" fill="#fffdf9"/>
+
+  <!-- Row 1 -->
+  <rect x="40" y="60" width="240" height="140" rx="14" fill="#fdeef3" stroke="#d9708f" stroke-width="2"/>
+  <text x="160" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">React client</text>
+  <text x="160" y="126" text-anchor="middle" font-size="14" fill="#8a6d7a">Create React App · axios</text>
+  <text x="160" y="150" text-anchor="middle" font-size="14" fill="#8a6d7a">pages: auth · recipes</text>
+  <text x="160" y="172" text-anchor="middle" font-size="14" fill="#8a6d7a">profile · admin</text>
+
+  <rect x="380" y="60" width="240" height="140" rx="14" fill="#fdeef3" stroke="#d9708f" stroke-width="2"/>
+  <text x="500" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">REST API</text>
+  <text x="500" y="126" text-anchor="middle" font-size="14" fill="#8a6d7a">Node.js · Express</text>
+  <text x="500" y="150" text-anchor="middle" font-size="14" fill="#8a6d7a">JWT auth · bcrypt hashing</text>
+  <text x="500" y="172" text-anchor="middle" font-size="14" fill="#8a6d7a">CORS · .env configuration</text>
+
+  <rect x="720" y="60" width="240" height="140" rx="14" fill="#eaf6ee" stroke="#4da36a" stroke-width="2"/>
+  <text x="840" y="100" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">MongoDB</text>
+  <text x="840" y="126" text-anchor="middle" font-size="14" fill="#8a6d7a">collection users</text>
+  <text x="840" y="150" text-anchor="middle" font-size="14" fill="#8a6d7a">collection messages</text>
+  <text x="840" y="172" text-anchor="middle" font-size="14" fill="#8a6d7a">(recipes, likes, comments)</text>
+
+  <line x1="282" y1="130" x2="378" y2="130" stroke="#8a6d7a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="330" y="118" text-anchor="middle" font-size="13" fill="#5c3347">HTTP · JSON</text>
+  <line x1="622" y1="130" x2="718" y2="130" stroke="#8a6d7a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="670" y="118" text-anchor="middle" font-size="13" fill="#5c3347">mongodb driver</text>
+
+  <!-- Routes -->
+  <text x="40" y="262" font-size="14" font-weight="700" fill="#5c3347">API ROUTES</text>
+  <path d="M500 202 V232" stroke="#8a6d7a" stroke-width="2" fill="none"/>
+  <path d="M130 232 H870" stroke="#8a6d7a" stroke-width="2" fill="none"/>
+  <path d="M130 232 V282 M377 232 V282 M623 232 V282 M870 232 V282" stroke="#8a6d7a" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+  <g text-anchor="middle">
+    <rect x="40" y="284" width="180" height="120" rx="12" fill="#fff" stroke="#d9708f" stroke-width="1.8"/>
+    <text x="130" y="314" font-size="15" font-weight="700" fill="#5c3347">/api/auth</text>
+    <text x="130" y="342" font-size="13" fill="#8a6d7a">register</text>
+    <text x="130" y="362" font-size="13" fill="#8a6d7a">login (token)</text>
+
+    <rect x="277" y="284" width="200" height="120" rx="12" fill="#fff" stroke="#d9708f" stroke-width="1.8"/>
+    <text x="377" y="314" font-size="15" font-weight="700" fill="#5c3347">/api/messages</text>
+    <text x="377" y="342" font-size="13" fill="#8a6d7a">create · list · filter</text>
+    <text x="377" y="362" font-size="13" fill="#8a6d7a">like · comment · delete</text>
+
+    <rect x="523" y="284" width="200" height="120" rx="12" fill="#fff" stroke="#d9708f" stroke-width="1.8"/>
+    <text x="623" y="314" font-size="15" font-weight="700" fill="#5c3347">/api/users</text>
+    <text x="623" y="342" font-size="13" fill="#8a6d7a">public / private</text>
+    <text x="623" y="362" font-size="13" fill="#8a6d7a">profiles by pseudo</text>
+
+    <rect x="780" y="284" width="180" height="120" rx="12" fill="#fff" stroke="#d9708f" stroke-width="1.8"/>
+    <text x="870" y="314" font-size="15" font-weight="700" fill="#5c3347">/api/admin</text>
+    <text x="870" y="342" font-size="13" fill="#8a6d7a">list users</text>
+    <text x="870" y="362" font-size="13" fill="#8a6d7a">change account status</text>
+  </g>
+
+  <!-- Features -->
+  <rect x="40" y="450" width="920" height="110" rx="14" fill="#f6f0f3" stroke="#e5d2da" stroke-width="1.5"/>
+  <text x="70" y="482" font-size="14" font-weight="700" fill="#5c3347">FEATURES</text>
+  <g font-size="14" fill="#5c3347" text-anchor="middle">
+    <rect x="70" y="496" width="200" height="34" rx="17" fill="#fff" stroke="#d9708f"/><text x="170" y="518">Search by ingredient</text>
+    <rect x="290" y="496" width="220" height="34" rx="17" fill="#fff" stroke="#d9708f"/><text x="400" y="518">Public / private profiles</text>
+    <rect x="530" y="496" width="200" height="34" rx="17" fill="#fff" stroke="#d9708f"/><text x="630" y="518">Likes &amp; comments</text>
+    <rect x="750" y="496" width="190" height="34" rx="17" fill="#fff" stroke="#d9708f"/><text x="845" y="518">Admin interface</text>
+  </g>
+</svg>

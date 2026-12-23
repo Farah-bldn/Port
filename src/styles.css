@@ -212,6 +212,20 @@ main, .footer { position: relative; z-index: 1; }
 .to-top { display: inline-flex; align-items: center; gap: 0.3rem; margin-top: 2rem; background: none; border: none; cursor: pointer; color: var(--rose2); font-size: 0.9rem; }
 .copy { text-align: center; margin-top: 2rem; font-size: 0.8rem; color: var(--muted); }
 
+/* ---------- Diagrams ---------- */
+.img--contain { object-fit: contain !important; background: #fffdf9; }
+.diagram { margin: 1.2rem 0 0.4rem; }
+.diagram figcaption { font-family: 'Caveat', cursive; font-size: 1.3rem; color: var(--rose2); margin-bottom: 0.3rem; }
+.diagram img { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); background: #fffdf9; }
+.modal__actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.6rem; }
+.modal__body .modal__actions .pill-btn { margin-top: 0; }
+
+/* ---------- Signature ---------- */
+.signature { display: inline-block; font-family: 'Mrs Saint Delafield', 'Caveat', cursive; font-size: clamp(2.6rem, 6vw, 3.6rem); line-height: 1.2; color: var(--rose2); padding: 0 0.4em 0.1em 0.2em; transform: rotate(-3deg); white-space: nowrap; }
+.signature-wrap { display: inline-block; }
+.signature-wrap.signature--right { display: block; text-align: right; margin-top: 0.4rem; }
+.footer .signature-wrap { margin-top: 1.4rem; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .nav__links { display: none; }

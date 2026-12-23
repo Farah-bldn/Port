@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8a6d7a"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" rx="18" fill="#fffdf9"/>
+
+  <!-- Row 1 -->
+  <rect x="40" y="60" width="220" height="120" rx="14" fill="#fdeef3" stroke="#d9708f" stroke-width="2"/>
+  <text x="150" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">Browser</text>
+  <text x="150" y="130" text-anchor="middle" font-size="14" fill="#8a6d7a">React + Vite</text>
+  <text x="150" y="152" text-anchor="middle" font-size="14" fill="#8a6d7a">FR / EN · dark mode · favourites</text>
+
+  <rect x="390" y="60" width="240" height="120" rx="14" fill="#fdeef3" stroke="#d9708f" stroke-width="2"/>
+  <text x="510" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">REST API</text>
+  <text x="510" y="130" text-anchor="middle" font-size="14" fill="#8a6d7a">FastAPI · Python 3.11</text>
+  <text x="510" y="152" text-anchor="middle" font-size="14" fill="#8a6d7a">JWT auth · bcrypt hashing</text>
+
+  <rect x="760" y="60" width="200" height="120" rx="14" fill="#f3f4f6" stroke="#9aa3ad" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="860" y="104" text-anchor="middle" font-size="20" font-weight="700" fill="#4b5563">TMDB API</text>
+  <text x="860" y="130" text-anchor="middle" font-size="14" fill="#6b7280">external movie data</text>
+  <text x="860" y="152" text-anchor="middle" font-size="14" fill="#6b7280">normalised by the API</text>
+
+  <line x1="262" y1="120" x2="388" y2="120" stroke="#8a6d7a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="325" y="108" text-anchor="middle" font-size="13" fill="#5c3347">HTTP · JSON</text>
+  <line x1="632" y1="120" x2="758" y2="120" stroke="#8a6d7a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="695" y="108" text-anchor="middle" font-size="13" fill="#5c3347">on cache miss</text>
+
+  <!-- Row 2 -->
+  <rect x="100" y="300" width="220" height="130" rx="14" fill="#fff4e8" stroke="#e08a3c" stroke-width="2"/>
+  <text x="210" y="342" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">Redis</text>
+  <text x="210" y="368" text-anchor="middle" font-size="14" fill="#8a6d7a">cache-aside strategy</text>
+  <text x="210" y="390" text-anchor="middle" font-size="14" fill="#8a6d7a">TTL 1 h per TMDB request</text>
+
+  <rect x="390" y="300" width="220" height="130" rx="14" fill="#eef3ff" stroke="#5b7bd5" stroke-width="2"/>
+  <text x="500" y="342" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">PostgreSQL</text>
+  <text x="500" y="368" text-anchor="middle" font-size="14" fill="#8a6d7a">users (hashed passwords)</text>
+  <text x="500" y="390" text-anchor="middle" font-size="14" fill="#8a6d7a">favourites</text>
+
+  <rect x="680" y="300" width="220" height="130" rx="14" fill="#f1ecfb" stroke="#8b6bd0" stroke-width="2"/>
+  <text x="790" y="342" text-anchor="middle" font-size="20" font-weight="700" fill="#5c3347">Kafka</text>
+  <text x="790" y="368" text-anchor="middle" font-size="14" fill="#8a6d7a">+ Zookeeper</text>
+  <text x="790" y="390" text-anchor="middle" font-size="14" fill="#8a6d7a">movie_search · add_favorite</text>
+
+  <path d="M450 182 V240 H210 V298" fill="none" stroke="#8a6d7a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="330" y="232" text-anchor="middle" font-size="13" fill="#5c3347">1 · read cache first</text>
+  <line x1="500" y1="182" x2="500" y2="298" stroke="#8a6d7a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="508" y="254" font-size="13" fill="#5c3347">SQL</text>
+  <path d="M570 182 V240 H790 V298" fill="none" stroke="#8a6d7a" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+  <text x="680" y="232" text-anchor="middle" font-size="13" fill="#5c3347">async event logging</text>
+
+  <!-- Deployment band -->
+  <rect x="40" y="480" width="920" height="90" rx="14" fill="#f6f0f3" stroke="#e5d2da" stroke-width="1.5"/>
+  <text x="70" y="512" font-size="14" font-weight="700" fill="#5c3347">DEPLOYMENT</text>
+  <g font-size="14" fill="#5c3347" text-anchor="middle">
+    <rect x="70" y="522" width="190" height="32" rx="16" fill="#fff" stroke="#d9708f"/><text x="165" y="543">Docker images</text>
+    <rect x="280" y="522" width="230" height="32" rx="16" fill="#fff" stroke="#d9708f"/><text x="395" y="543">Kubernetes (Minikube)</text>
+    <rect x="530" y="522" width="200" height="32" rx="16" fill="#fff" stroke="#d9708f"/><text x="630" y="543">Ingress · cinecloud.local</text>
+    <rect x="750" y="522" width="190" height="32" rx="16" fill="#fff" stroke="#d9708f"/><text x="845" y="543">GitLab CI · Kaniko</text>
+  </g>
+</svg>

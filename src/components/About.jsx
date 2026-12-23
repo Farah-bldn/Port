@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { GraduationCap, Briefcase, MapPin, ChevronDown } from 'lucide-react';
 import { photo } from '../data.js';
+import Signature from './Signature.jsx';
 
 const stickers = [
   { e: '🌸', s: 36, style: { top: -20, left: -10 }, r: -10, d: 0 },
@@ -59,7 +60,6 @@ export default function About({ t }) {
     <section className="section" id="about">
       <Reveal>
         <h2 className="title">{a.title}</h2>
-        <p className="hand">{a.sub} 🌸</p>
       </Reveal>
 
       <Reveal>
@@ -79,6 +79,7 @@ export default function About({ t }) {
             <h3 className="hand hand--xl">{a.hi}</h3>
             <p className="hand hand--bio">{a.p1}</p>
             <p className="hand hand--sub">{a.p2}</p>
+            <Signature className="signature--right" />
           </div>
 
           {stickers.map((s) => (

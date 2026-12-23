@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, X } from 'lucide-react';
+import { ExternalLink, Play, X } from 'lucide-react';
 import { skillAliases } from '../data.js';
 
 const BASE = import.meta.env.BASE_URL;
 const src = (p) => `${BASE}${p.img}`;
 
 function Cover({ p, className }) {
-  if (p.img) return <img className={className} src={src(p)} alt={p.title} loading="lazy" draggable={false} />;
+  if (p.img) return <img className={`${className} ${p.contain ? 'img--contain' : ''}`} src={src(p)} alt={p.title} loading="lazy" draggable={false} />;
   return <div className={`${className} cover-fallback`}><span>{p.icon}</span></div>;
 }
 
@@ -65,11 +65,24 @@ function Modal({ p, t, onClose }) {
           <h3>{p.title}</h3>
           <p>{p.long}</p>
           <div className="chips">{p.stack.map((x) => (<span key={x} className="chip">{x}</span>))}</div>
-          {p.link && (
-            <a className="pill-btn pill-btn--rose" href={p.link} target="_blank" rel="noopener noreferrer">
-              <ExternalLink size={14} /> {t.projects.code}
-            </a>
+          {p.diagram && (
+            <figure className="diagram">
+              <figcaption>{t.projects.diagram}</figcaption>
+              <img src={`${BASE}${p.diagram}`} alt={`${p.title} - ${t.projects.diagram}`} loading="lazy" draggable={false} />
+            </figure>
           )}
+          <div className="modal__actions">
+            {p.link && (
+              <a className="pill-btn pill-btn--rose" href={p.link} target="_blank" rel="noopener noreferrer">
+                <ExternalLink size={14} /> {t.projects.code}
+              </a>
+            )}
+            {p.video && (
+              <a className="pill-btn pill-btn--plum" href={p.video} target="_blank" rel="noopener noreferrer">
+                <Play size={14} /> {t.projects.video}
+              </a>
+            )}
+          </div>
         </div>
       </motion.div>
     </motion.div>
@@ -85,7 +98,7 @@ export default function Projects({ t, filter, setFilter }) {
     <section className="projects" id="projects">
       <div className="section">
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-          <h2 className="title">{t.projects.title} 💖</h2>
+          <h2 className="title">{t.projects.title}</h2>
           <p className="hand">{t.projects.sub}</p>
         </motion.div>
 

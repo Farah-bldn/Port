@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, MapPin, ArrowUp, Copy } from 'lucide-react';
 import { links, photo } from '../data.js';
+import Signature from './Signature.jsx';
 
 // Brand icons are no longer shipped by lucide, so these two are inline SVGs.
 const Github = ({ size = 22 }) => (
@@ -86,6 +87,8 @@ export default function Footer({ t }) {
             <ArrowUp size={16} /> {f.top}
           </motion.button>
         </div>
+
+        <div className="center"><Signature /></div>
 
         <p className="copy">© {new Date().getFullYear()} Farah Belaidouni. {f.made} 🌸</p>
       </div>
