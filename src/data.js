@@ -105,9 +105,9 @@ export const i18n = {
         },
       ],
       certList: [
-        { name: 'MySQL for Data Engineering', url: '' },
-        { name: 'Statistics for Data Science', url: '' },
-        { name: 'Generative AI: Prompt Engineering', url: '' },
+        { name: 'MySQL for Data Engineering', url: 'https://www.coursera.org/account/accomplishments/verify/RT8CQC5W2673' },
+        { name: 'Statistics for Data Science', url: 'https://www.coursera.org/account/accomplishments/verify/FDTLI3937E4Q' },
+        { name: 'Generative AI: Prompt Engineering', url: 'https://www.coursera.org/account/accomplishments/verify/A7UXHBMUKS1R' },
       ],
     },
     projects: {
@@ -244,9 +244,9 @@ export const i18n = {
         },
       ],
       certList: [
-        { name: 'MySQL for Data Engineering', url: '' },
-        { name: 'Statistics for Data Science', url: '' },
-        { name: 'Generative AI: Prompt Engineering', url: '' },
+        { name: 'MySQL for Data Engineering', url: 'https://www.coursera.org/account/accomplishments/verify/RT8CQC5W2673' },
+        { name: 'Statistics for Data Science', url: 'https://www.coursera.org/account/accomplishments/verify/FDTLI3937E4Q' },
+        { name: 'Generative AI: Prompt Engineering', url: 'https://www.coursera.org/account/accomplishments/verify/A7UXHBMUKS1R' },
       ],
     },
     projects: {
