@@ -13,6 +13,7 @@ import CursorGlow from './components/CursorGlow.jsx';
 export default function App() {
   const [lang, setLang] = useState(() => localStorage.getItem('lang') || 'fr');
   const [dark, setDark] = useState(() => localStorage.getItem('theme') === 'dark');
+  const [rigor, setRigor] = useState(() => localStorage.getItem('mode') === 'rigor');
   const [filter, setFilter] = useState(null);
   const [ready, setReady] = useState(false);
   const t = i18n[lang];
@@ -31,11 +32,16 @@ export default function App() {
     localStorage.setItem('theme', dark ? 'dark' : 'light');
   }, [dark]);
 
+  useEffect(() => {
+    document.documentElement.dataset.mode = rigor ? 'rigor' : 'soft';
+    localStorage.setItem('mode', rigor ? 'rigor' : 'soft');
+  }, [rigor]);
+
   return (
     <>
       <motion.div className="progress" style={{ scaleX: progress }} />
       <CursorGlow />
-      <Navbar t={t} lang={lang} setLang={setLang} dark={dark} setDark={setDark} visible={ready} />
+      <Navbar t={t} lang={lang} setLang={setLang} dark={dark} setDark={setDark} rigor={rigor} setRigor={setRigor} visible={ready} />
       <main>
         <Hero t={t} onReady={onReady} />
         <Divider />
